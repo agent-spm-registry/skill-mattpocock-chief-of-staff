@@ -1,0 +1,13 @@
+name: "chief-of-staff"
+scope: "@mattpocock"
+version: "1.0.0"
+description: "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread."
+license: "MIT"
+author: "mattpocock"
+entry: "SKILL.md"
+upstream:
+  repo: "mattpocock/skills"
+  branch: "main"
+  path: "skills/in-progress/chief-of-staff"
+  commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+  url: "https://github.com/mattpocock/skills/tree/main/skills/in-progress/chief-of-staff"
